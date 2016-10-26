@@ -1,0 +1,12 @@
+## BCO Registry Editor Wiki
+[![Build Status](https://travis-ci.org/openbase/bco.registry.editor.svg?branch=master)](https://travis-ci.org/openbase/bco.registry.editor?branch=master)
+[![Build Status](https://travis-ci.org/openbase/bco.registry.editor.svg?branch=latest-stable)](https://travis-ci.org/openbase/bco.registry.editor?branch=latest-stable)
+
+### Maven Artifact
+```xml
+<dependency>
+    <groupId>org.openbase.bco.registry</groupId>
+    <artifactId>editor</artifactId>
+    <version>[1.1,1.2-SNAPSHOT)</version>
+</dependency>
+```
