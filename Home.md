@@ -7,6 +7,6 @@
 <dependency>
     <groupId>org.openbase.bco.registry</groupId>
     <artifactId>editor</artifactId>
-    <version>[1.1,1.2-SNAPSHOT)</version>
+    <version>[1.4,1.5-SNAPSHOT)</version>
 </dependency>
 ```
